@@ -1,0 +1,18 @@
+Task 4:
+Using bash scripting, write a bash script that does the following:
+i. Navigates to the desktop of your computer.
+ii. Creates 2 folders called fld1 and fld2.
+iii. Moves the second folder: fld2 into fld1 only if the current date of your system is same as
+the date of writing your exam.
+iv. Navigates into the fld1 and rename fld2 to git
+download.
+_
+v. Navigate into the git
+download folder and download the readme file from
+_
+https://github.com/wkslectures/midsem/blob/main/README.md into it using wget.
+vi. Append the message: [Your name] has successfully downloaded the readme file.
+vii. Navigate into the fld1 folder and create 4 txt files using a loop.
+viii. Rename each of the files with the file extension for the 4 scripting languages(Python,
+JavaScript, PHP, Bash) we have discussed in class.
+ix. Use your script to open each of your files created in vscode.
